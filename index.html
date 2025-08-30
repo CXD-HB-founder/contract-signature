@@ -499,7 +499,9 @@
                 }).then(canvas => {
                     // 다운로드 링크 생성
                     const link = document.createElement('a');
-                    link.download = `계약_${new Date().getTime()}.png`;
+                    const signerName = document.getElementById('signerName2').value || '서명자';
+                    const signerId = document.getElementById('signerId2').value || 'ID';
+                    link.download = `계약_${signerName}_${signerId}.png`;
                     link.href = canvas.toDataURL('image/png');
                     link.click();
                     
