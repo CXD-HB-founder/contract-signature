@@ -89,9 +89,8 @@
         <div class="contract-container mx-auto bg-white p-8 md:p-12 rounded-lg shadow-sm mb-8">
             <!-- 계약 제목 -->
             <div class="text-center mb-8">
-                <h2 class="text-2xl md:text-3xl font-bold mb-2">비밀유지협약</h2>
+                <h2 class="text-2xl md:text-3xl font-bold mb-2">태오법률사무소비밀유지협약</h2>
                 <p class="text-gray-500 mb-2">협의 번호: 20250830629</p>
-                <p class="text-gray-500">체결일자: 2025년 8월 30일　　체결장소: 중국 선전시 남산구</p>
             </div>
             
             <!-- 계약 본문 -->
@@ -142,23 +141,11 @@
             <!-- 서명 구역 -->
             <div class="mt-16">
                 <div class="border-t-2 border-gray-200 pt-8">
-                    <div class="grid md:grid-cols-2 gap-12">
-                        <!-- 갑방 서명 구역 -->
-                        <div class="border border-gray-200 p-6 rounded-lg bg-gray-50">
-                            <!-- <h3 class="text-lg font-semibold mb-4">갑방 서명구역</h3> -->
-                            <div class="space-y-4 mb-6">
-                                <p class="text-sm text-gray-600">태오법률사무소</p>
-                            </div>
-                            <div class="flex flex-col space-y-2 text-sm text-gray-600">
-                                <div class="flex justify-between">
-                                    <span>서명일자:</span>
-                                    <span id="signDate1">_____________</span>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="grid grid-cols-1 gap-8">
+                        
                         
                         <!-- 을방 서명 구역 -->
-                        <div class="border border-gray-200 p-6 rounded-lg bg-gray-50">
+                        <div class="border border-gray-200 p-4 md:p-6 rounded-lg bg-gray-50">
                             <!-- <h3 class="text-lg font-semibold mb-4">을방 서명구역</h3> -->
                             <div class="space-y-4 mb-6">
                                 <p class="text-sm text-gray-600">이름:</p>
@@ -168,6 +155,20 @@
                                 <div class="flex justify-between">
                                     <span>서명일자:</span>
                                     <span id="signDate2">_____________</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 갑방 서명 구역 -->
+                        <div class="border border-gray-200 p-4 md:p-6 rounded-lg bg-gray-50 h-48 flex flex-col justify-between">
+                            <!-- <h3 class="text-lg font-semibold mb-4">갑방 서명구역</h3> -->
+                            <div class="space-y-4">
+                                <p class="text-sm text-gray-600">태오법률사무소</p>
+                            </div>
+                            <div class="flex flex-col space-y-2 text-sm text-gray-600">
+                                <div class="flex justify-between">
+                                    <span>서명일자:</span>
+                                    <span id="signDate1">_____________</span>
                                 </div>
                             </div>
                         </div>
@@ -205,7 +206,7 @@
     <footer class="bg-dark text-white py-6">
         <div class="container mx-auto px-4 text-center">
             <p>간단한 계약서 서명 도구 &copy; 2023</p>
-            <p class="text-gray-400 text-sm mt-1">참고: 이 도구는 시연용으로만 사용되며 법적 효력이 없음</p>
+            <!-- <p class="text-gray-400 text-sm mt-1">참고: 이 도구는 시연용으로만 사용되며 법적 효력이 없음</p> -->
         </div>
     </footer>
 
@@ -262,7 +263,6 @@
             
             // 페이지 표시 업데이트
             document.querySelector('p.text-gray-500.mb-2').textContent = `협의 번호: ${negotiationNumber}`;
-            document.querySelector('p.text-gray-500:not(.mb-2)').innerHTML = `체결일자: ${signingDate}　　체결장소: 중국 선전시 남산구`;
             
             // 갑방 서명일자 자동 설정
             const currentDate = getCurrentDate();
